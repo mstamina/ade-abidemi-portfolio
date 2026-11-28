@@ -50,5 +50,21 @@ def add_transaction():
     save_data()
     print("Transaction saved!")
 
+def show_summary():
+    income = sum(
+        t["amount"] for t in transactions
+        if t["type"] == "income"
+    )
+
+    expenses = sum(
+        t["amount"] for t in transactions
+        if t["type"] == "expense"
+    )
+
+    print("\n===== ACCOUNT SUMMARY =====")
+    print("Total Income: ₦", income)
+    print("Total Expenses: ₦", expenses)
+    print("Available Balance: ₦", income - expenses)
+
 
 
