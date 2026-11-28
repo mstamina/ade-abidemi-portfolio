@@ -242,3 +242,22 @@ render();
 </script>
 </body>
 </html>
+
+## Project 2: Personal Expense Tracker
+
+A responsive personal finance application built with HTML, CSS and JavaScript.
+
+### Features
+- Track monthly income.
+- Record daily expenses.
+- Categorise transactions.
+- Calculate available balance automatically.
+- View transaction history.
+- Delete transactions.
+- Save records in browser storage.
+
+### Live Application
+https://mstamina.github.io/ade-abidemi-portfolio/expense-tracker.html
+
+### Technologies
+HTML5, CSS3, JavaScript, Browser Local Storage.
