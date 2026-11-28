@@ -66,5 +66,26 @@ def show_summary():
     print("Total Expenses: ₦", expenses)
     print("Available Balance: ₦", income - expenses)
 
+while True:
+    print("\nSTAMINA EXPENSE TRACKER")
+    print("1. Add transaction")
+    print("2. View account summary")
+    print("3. Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1":
+        add_transaction()
+
+    elif choice == "2":
+        show_summary()
+
+    elif choice == "3":
+        print("Goodbye!")
+        break
+
+    else:
+        print("Invalid option")
+
 
 
