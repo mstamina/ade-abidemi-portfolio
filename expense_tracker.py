@@ -22,4 +22,33 @@ def save_data():
 transactions = load_data()
 
 print("Storage system ready!")
+def add_transaction():
+    description = input("Description: ")
+    amount = float(input("Amount in Naira: "))
+    category = input("Category: ")
+
+    print("1. Income")
+    print("2. Expense")
+
+    choice = input("Choose transaction type: ")
+
+    if choice == "1":
+        transaction_type = "income"
+    elif choice == "2":
+        transaction_type = "expense"
+    else:
+        print("Invalid choice")
+        return
+
+    transactions.append({
+        "description": description,
+        "amount": amount,
+        "category": category,
+        "type": transaction_type
+    })
+
+    save_data()
+    print("Transaction saved!")
+
+
 
